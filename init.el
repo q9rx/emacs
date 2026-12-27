@@ -20,10 +20,6 @@
 (setq auto-save-default nil)
 (setq create-lockfiles nil)
 
-; Set line at 80
-(setq-default fill-column 80)
-(global-display-fill-column-indicator-mode 1)
-
 ; electric-buffer-list
 (define-key global-map "\C-x\C-b" 'electric-buffer-list)
 
