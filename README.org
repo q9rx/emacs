@@ -1,14 +1,13 @@
 * Emacsを使うときのメモ
-
 ** 環境変数
-
-   環境変数のHOMEを設定しておく。
-   例：HOME=C:\Users\admin
+*** Windows
+    環境変数のHOMEを設定しておく。
+    例：HOME=C:\Users\admin
 
 ** 設定ファイル
 
-   設定は、%HOME%\.emacs.d\init.elに書く。
-   ウィンドウ関連の設定は、%HOME%\.emacs.d\init.elに書く。
+    設定は、.emacs.d/init.elに書く。
+    ウィンドウ関連の設定は、.emacs.d/early-init.elに書く。
 
 ** レポジトリから取得したファイルを使う設定
    init.elとearly-init.elをGitHubのレポジトリのファイルへのシンボリックリンクにする。
@@ -18,5 +17,11 @@
    mklink %HOME%\.emacs.d\early-init.el %HOME%\Documents\GitHub\emacs\early-init.el
    #+END_SRC
 
-** 設定メモ
-   Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
+** init.el
+*** Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
+
+*** 画面の右端に線を引く
+
+; Set line at 80
+(setq-default fill-column 80)
+(global-display-fill-column-indicator-mode 1)
