@@ -1,22 +1,32 @@
 * Emacsを使うときのメモ
-
 ** 環境変数
-
-   環境変数のHOMEを設定しておく。
-   例：HOME=C:\Users\admin
+*** Windows
+    環境変数のHOMEを設定しておく。
+    例：HOME=C:\Users\admin
 
 ** 設定ファイル
 
-   設定は、%HOME%\.emacs.d\init.elに書く。
-   ウィンドウ関連の設定は、%HOME%\.emacs.d\init.elに書く。
+    設定は、.emacs.d/init.elに書く。
+    ウィンドウ関連の設定は、.emacs.d/early-init.elに書く。
 
 ** レポジトリから取得したファイルを使う設定
    init.elとearly-init.elをGitHubのレポジトリのファイルへのシンボリックリンクにする。
 
-   #+BEGIN_SRC cmd
+ #+BEGIN_SRC cmd
    mklink %HOME%\.emacs.d\init.el %HOME%\Documents\GitHub\emacs\init.el
    mklink %HOME%\.emacs.d\early-init.el %HOME%\Documents\GitHub\emacs\early-init.el
-   #+END_SRC
+ #+END_SRC cmd
 
-** 設定メモ
-   Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
+** init.el
+*** 行頭の設定
+Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
+
+*** 画面の右端に線を引く
+ #+BEGIN_SRC lisp
+; Set line at 80
+(setq-default fill-column 80)
+(global-display-fill-column-indicator-mode 1)
+ #+END_SRC cmd
+
+ ただし、端末上で使うとおかしくなる。特にバッファーを縦に表示しているときはおかしくなる。
+ なので、これを使うより、コメントで幅確認するほうがよさげ。
