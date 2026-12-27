@@ -18,12 +18,15 @@
  #+END_SRC cmd
 
 ** init.el
-*** Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
+*** 行頭の設定
+Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
 
 *** 画面の右端に線を引く
-
  #+BEGIN_SRC lisp
 ; Set line at 80
 (setq-default fill-column 80)
 (global-display-fill-column-indicator-mode 1)
  #+END_SRC cmd
+
+ ただし、端末上で使うとおかしくなる。特にバッファーを縦に表示しているときはおかしくなる。
+ なので、これを使うより、コメントで幅確認するほうがよさげ。
