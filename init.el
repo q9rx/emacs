@@ -5,15 +5,15 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 ; Language. Must be placed before conding settings
-(set-language-environment "Japanese")
+; (set-language-environment "Japanese")
 
 ; Coding
-(set-default-coding-systems 'utf-8-unix)
-(prefer-coding-system 'utf-8)
+;(set-default-coding-systems 'utf-8-unix)
+;(prefer-coding-system 'utf-8)
 
 ; Font
-(set-face-attribute 'default nil :family "Consolas" :height 100)
-(set-fontset-font t 'japanese-jisx0208 (font-spec :family "BIZ UDGothic"))
+; (set-face-attribute 'default nil :family "Consolas" :height 100)
+; (set-fontset-font t 'japanese-jisx0208 (font-spec :family "BIZ UDGothic"))
 
 ; Disable backup, auto-save, and lock files
 (setq make-backup-files nil)
