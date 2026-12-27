@@ -15,7 +15,7 @@
  #+BEGIN_SRC cmd
    mklink %HOME%\.emacs.d\init.el %HOME%\Documents\GitHub\emacs\init.el
    mklink %HOME%\.emacs.d\early-init.el %HOME%\Documents\GitHub\emacs\early-init.el
- #+BEGIN_SRC cmd
+ #+END_SRC cmd
 
 ** init.el
 *** Emacs 31ぐらいから先頭に「;;; -*- lexical-binding: t; -*-」を入れないと警告が出る。
@@ -26,4 +26,4 @@
 ; Set line at 80
 (setq-default fill-column 80)
 (global-display-fill-column-indicator-mode 1)
- #+BEGIN_SRC cmd
+ #+END_SRC cmd
